@@ -1,0 +1,1 @@
+import{TaskForm}from"@/components/task-form";import{createTask}from"@/app/actions";export const metadata={title:"Tambah tugas"};export default function NewTask(){return <><h1 className="text-3xl font-black">Tambah tugas</h1><p className="mt-2 text-zinc-500">Catat detailnya sekarang, kerjakan dengan lebih tenang.</p><TaskForm action={createTask}/></>}

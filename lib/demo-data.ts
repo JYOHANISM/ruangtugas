@@ -1,0 +1,8 @@
+import type{Task}from"./types";
+const now=Date.now();const day=86400000;
+export const demoTasks:Task[]=[
+{id:"demo-analisis",user_id:"demo",title:"Analisis Studi Kasus Marketplace",description:"Susun analisis proses bisnis, identifikasi masalah utama, dan berikan rekomendasi perbaikan dalam format PDF.",course_name:"Sistem Informasi Manajemen",lecturer_name:"Dr. Rina Permata",deadline:new Date(now+day).toISOString(),priority:"high",status:"in_progress",created_at:new Date(now-day).toISOString(),updated_at:new Date(now).toISOString()},
+{id:"demo-ui",user_id:"demo",title:"Prototype Aplikasi Perpustakaan",description:"Buat prototype high-fidelity untuk alur peminjaman dan pengembalian buku.",course_name:"Interaksi Manusia dan Komputer",lecturer_name:"Fajar Nugraha, M.Kom.",deadline:new Date(now+4*day).toISOString(),priority:"medium",status:"pending",created_at:new Date(now-2*day).toISOString(),updated_at:new Date(now-2*day).toISOString()},
+{id:"demo-basis-data",user_id:"demo",title:"Normalisasi Database Akademik",description:"Normalisasi skema hingga bentuk 3NF dan sertakan diagram relasi akhir.",course_name:"Basis Data",lecturer_name:"Nadia Putri, M.T.",deadline:new Date(now+7*day).toISOString(),priority:"high",status:"pending",created_at:new Date(now-3*day).toISOString(),updated_at:new Date(now-3*day).toISOString()},
+{id:"demo-jaringan",user_id:"demo",title:"Laporan Praktikum Subnetting",description:"Lengkapi tabel subnet dan dokumentasikan hasil simulasi jaringan.",course_name:"Jaringan Komputer",lecturer_name:"Arief Rahman, M.Kom.",deadline:new Date(now-2*day).toISOString(),priority:"low",status:"completed",created_at:new Date(now-8*day).toISOString(),updated_at:new Date(now-day).toISOString()},
+];

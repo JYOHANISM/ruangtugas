@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="container py-20" aria-live="polite"><div className="h-10 w-64 animate-pulse rounded bg-zinc-200"/><div className="mt-8 grid-cards">{[1,2,3,4].map(i=><div key={i} className="h-36 animate-pulse rounded-2xl bg-zinc-200"/>)}</div></main>}

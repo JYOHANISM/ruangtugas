@@ -1,0 +1,2 @@
+import{updatePassword}from"@/app/actions";import{UpdatePasswordForm}from"@/components/password-form";
+export const metadata={title:"Buat password baru"};export default function UpdatePassword(){return <section className="card mx-auto max-w-md p-7 sm:p-9"><h1 className="text-3xl font-black">Buat password baru</h1><p className="mb-7 mt-2 text-zinc-500">Gunakan minimal 8 karakter dan jangan gunakan kembali password lama.</p><UpdatePasswordForm action={updatePassword}/></section>}

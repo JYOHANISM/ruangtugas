@@ -1,0 +1,2 @@
+import Link from "next/link";import { Sparkles } from "lucide-react";
+export function Logo(){return <Link href="/" className="group flex items-center gap-2.5 text-lg font-black tracking-tight"><span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[#7C5CFF] via-[#A855F7] to-[#22D3EE] text-white shadow-[0_8px_24px_rgba(124,92,255,.35)] transition-transform group-hover:rotate-6"><Sparkles size={18}/></span><span>Ruang<span className="text-[#a78bfa]">Tugas</span></span></Link>}

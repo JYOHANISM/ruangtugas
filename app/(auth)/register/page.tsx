@@ -1,0 +1,2 @@
+import{redirect}from"next/navigation";import{AuthForm}from"@/components/auth-form";import{register}from"@/app/actions";import{createClient}from"@/lib/supabase/server";
+export default async function Register(){const{data:{user}}=await(await createClient()).auth.getUser();if(user)redirect("/dashboard");return <section className="card mx-auto max-w-md p-7 sm:p-9"><h1 className="text-3xl font-black">Mulai lebih teratur</h1><p className="mb-7 mt-2 text-zinc-500">Satu ruang untuk semua tugas kuliahmu.</p><AuthForm mode="register" action={register}/></section>}

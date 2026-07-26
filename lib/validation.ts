@@ -1,0 +1,5 @@
+import { z } from "zod";
+export const authSchema=z.object({email:z.string().email("Masukkan alamat email yang valid."),password:z.string().min(8,"Kata sandi minimal 8 karakter.")});
+export const forgotPasswordSchema=z.object({email:z.string().email("Masukkan alamat email yang valid.")});
+export const updatePasswordSchema=z.object({password:z.string().min(8,"Kata sandi minimal 8 karakter."),confirm_password:z.string().min(8,"Konfirmasi kata sandi wajib diisi.")}).refine(data=>data.password===data.confirm_password,{message:"Konfirmasi kata sandi tidak sama.",path:["confirm_password"]});
+export const taskSchema=z.object({title:z.string().trim().min(3,"Judul minimal 3 karakter.").max(120),description:z.string().trim().max(2000).optional(),course_name:z.string().trim().min(2,"Nama mata kuliah wajib diisi.").max(100),lecturer_name:z.string().trim().max(100).optional(),deadline:z.string().min(1,"Deadline wajib diisi.").refine(v=>!Number.isNaN(Date.parse(v)),"Deadline tidak valid."),priority:z.enum(["low","medium","high"]),status:z.enum(["pending","in_progress","completed"])});
