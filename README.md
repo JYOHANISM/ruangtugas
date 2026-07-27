@@ -50,6 +50,7 @@ Buka `http://localhost:3000`.
 ```env
 NEXT_PUBLIC_SUPABASE_URL=https://PROJECT.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=YOUR_ANON_KEY
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
 
 5. Di Authentication → URL Configuration, atur Site URL lokal ke `http://localhost:3000` dan tambahkan `http://localhost:3000/auth/callback` ke Redirect URLs. Bila email confirmation aktif, pengguna perlu membuka email konfirmasi sebelum login.
@@ -68,7 +69,7 @@ npm start
 ## Deploy ke Vercel
 
 1. Import repository GitHub melalui Vercel dan pilih framework Next.js.
-2. Tambahkan `NEXT_PUBLIC_SUPABASE_URL` dan `NEXT_PUBLIC_SUPABASE_ANON_KEY` di Project Settings → Environment Variables untuk Production, Preview, dan Development sesuai kebutuhan.
+2. Tambahkan `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, dan `NEXT_PUBLIC_SITE_URL` di Project Settings → Environment Variables. Isi `NEXT_PUBLIC_SITE_URL` untuk Production dengan domain Vercel lengkap, misalnya `https://ruangtugas.vercel.app`, tanpa slash di akhir.
 3. Deploy. Tambahkan domain Vercel ke Supabase Authentication → URL Configuration dan izinkan `https://DOMAIN-ANDA.vercel.app/auth/callback` pada Redirect URLs agar pemulihan password bekerja.
 
 Tidak diperlukan XAMPP, Apache, PHP, MySQL lokal, filesystem persisten, atau konfigurasi Vercel khusus.
